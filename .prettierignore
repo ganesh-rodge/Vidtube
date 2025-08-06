@@ -1,0 +1,8 @@
+/node_modules
+./package.json
+/.vscode
+./dist
+
+*.env
+.env
+.env.*
